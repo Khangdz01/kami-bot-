@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "kami-baritone",
+  "version": "0.1.0",
+  "name": "Kami Baritone",
+  "description": "Kami Meteor addon for coordinated mining, navigation, and bounded loot collection.",
+  "authors": [
+    "kami"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": [
+      "com.kami.baritone.KamiBaritoneAddon"
+    ]
+  },
+  "custom": {
+    "meteor-client:color": "255,170,0",
+    "modmenu": {
+      "parent": {
+        "id": "meteor-client"
+      }
+    }
+  },
+  "depends": {
+    "java": ">=21",
+    "minecraft": "1.21.11",
+    "meteor-client": "*"
+  }
+}
